@@ -82,11 +82,13 @@ export function useHeroScrollAnimation() {
           // Pins the hero section and drives frame animation via scroll
           // pinSpacing: true ensures natural layout flow to next sections after unpin
           ScrollTrigger.create({
+            refreshPriority: 1,
+            id: "video",
             trigger: heroSectionRef.current,
             start: "top top",
             end: `+=${scrollHeight}`,
             pin: true,
-            markers: false,
+            markers: true,
             pinSpacing: true,
             scrub: 1,
             onUpdate: (self) => {

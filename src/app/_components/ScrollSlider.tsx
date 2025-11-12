@@ -71,9 +71,11 @@ export default function ScrollSlider({ sectionCount }: ScrollSliderProps) {
 
     // Progress bar ScrollTrigger
     ScrollTrigger.create({
+      refreshPriority: 10,
+      id:"someST",
       trigger: firstSection,
       start: "top top", // When Section 0 top reaches viewport top
-      endTrigger: lastSection,
+      // endTrigger: lastSection,
       end: "bottom bottom", // When last section bottom reaches viewport bottom
       markers: true,
       scrub: true,
